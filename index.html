@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Daftar produk panel private dan layanan reseller. Pesan dengan mudah melalui WhatsApp.">
+  <title>Ditzz Panel Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Ditzz Panel Store">
+      <span class="brand-mark">D</span><span>DITZZ<span class="brand-muted">STORE</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+    <nav id="navLinks">
+      <a href="#produk">Produk</a><a href="#keunggulan">Keunggulan</a><a href="#pembayaran">Pembayaran</a><a href="#kontak">Kontak</a>
+    </nav>
+    <a class="nav-cta" href="#produk">Lihat Produk <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> PANEL HOSTING STORE</div>
+        <h1>Solusi panel<br><span>praktis & andal.</span></h1>
+        <p>Pilih paket panel sesuai kebutuhanmu. Proses pemesanan mudah, informasi harga transparan, dan bantuan tersedia melalui kontak seller.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#produk">Jelajahi Produk <span>→</span></a><a class="button button-ghost" href="#kontak">Hubungi Seller</a></div>
+        <div class="hero-note"><span>✓</span> Pilihan paket mulai dari Rp2.000</div>
+      </div>
+      <div class="hero-visual" aria-label="Ilustrasi panel hosting">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="server-card">
+          <div class="server-top"><span class="server-dot"></span><span class="server-dot"></span><span class="server-dot"></span><small>SERVER OVERVIEW</small></div>
+          <div class="server-icon">▤</div>
+          <div class="server-title">PANEL PRIVATE</div><div class="server-sub">Your hosting, your control.</div>
+          <div class="server-line"><span>Resource</span><b>READY</b></div>
+          <div class="meter"><i></i></div>
+          <div class="server-stats"><div><b>30</b><small>HARI AKTIF</small></div><div><b>24/7</b><small>AKSES</small></div><div><b>∞</b><small>FLEKSIBEL</small></div></div>
+        </div>
+        <div class="float-tag tag-top">✦ SIMPLE ORDER</div><div class="float-tag tag-bottom">● READY TO ORDER</div>
+      </div>
+    </section>
+
+    <section class="section products-section" id="produk">
+      <div class="section-heading"><div><div class="eyebrow">DAFTAR PRODUK</div><h2>Pilih paketmu<span>.</span></h2><p>Paket panel private dan akses reseller.</p></div>
+        <div class="product-tools"><label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Cari produk..." aria-label="Cari produk"></label>
+          <select id="sortSelect" aria-label="Urutkan produk"><option value="default">Urutan awal</option><option value="low">Harga terendah</option><option value="high">Harga tertinggi</option></select></div>
+      </div>
+      <div class="filter-row"><button class="filter active" data-filter="all">Semua</button><button class="filter" data-filter="private">Panel Private</button><button class="filter" data-filter="akses">Akses Khusus</button><span id="resultCount"></span></div>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>Produk tidak ditemukan. Coba kata kunci lain.</p>
+    </section>
+
+    <section class="benefits-section" id="keunggulan">
+      <div class="benefit-intro"><div class="eyebrow">KENAPA MEMILIH KAMI?</div><h2>Fokus ke kebutuhan,<br><span>bukan kerumitan.</span></h2><p>Informasi paket dan cara pemesanan dibuat sederhana agar kamu bisa memilih dengan nyaman.</p></div>
+      <div class="benefit-grid">
+        <article class="benefit"><span class="benefit-icon">◈</span><h3>Privasi</h3><p>Panel private dengan klaim anti-intip dari penjual.</p></article>
+        <article class="benefit"><span class="benefit-icon">✓</span><h3>Bergaransi</h3><p>Paket disertai garansi sesuai ketentuan seller.</p></article>
+        <article class="benefit"><span class="benefit-icon">◷</span><h3>Aktif 30 Hari</h3><p>Masa aktif paket panel private selama 30 hari.</p></article>
+        <article class="benefit"><span class="benefit-icon">⌘</span><h3>Untuk Hosting</h3><p>Cocok untuk kebutuhan hosting sesuai spesifikasi paket.</p></article>
+      </div>
+      <div class="legal-note">Keterangan fitur dan garansi mengikuti ketentuan penjual. Pastikan detail layanan, batas penggunaan, dan kebijakan garansi dikonfirmasi sebelum membayar.</div>
+    </section>
+
+    <section class="section payment-section" id="pembayaran">
+      <div class="section-heading"><div><div class="eyebrow">PEMBAYARAN</div><h2>Bayar dengan mudah<span>.</span></h2><p>Pilih metode pembayaran, lalu konfirmasi ke seller.</p></div></div>
+      <div class="payment-grid">
+        <article class="payment-card">
+          <div class="payment-head"><span class="payment-logo qris-logo">QR</span><div><h3>QRIS</h3><p>Pembayaran melalui scan QR</p></div></div>
+          <div class="qris-placeholder"><div class="qr-symbol">▦</div><b>QRIS BELUM DIUNGGAH</b><small>Seller dapat mengganti area ini dengan foto QRIS.</small></div>
+          <p class="payment-hint">Periksa nama merchant dan nominal sebelum menyelesaikan pembayaran.</p>
+        </article>
+        <article class="payment-card">
+          <div class="payment-head"><span class="payment-logo dana-logo">D</span><div><h3>DANA</h3><p>Transfer ke akun DANA seller</p></div></div>
+          <div class="account-detail"><small>NOMOR DANA</small><div><strong id="danaNumber">Belum diisi seller</strong><button class="copy-btn" data-copy="danaNumber">Salin</button></div></div>
+          <div class="account-detail"><small>ATAS NAMA</small><div><strong id="danaName">Belum diisi seller</strong></div></div>
+          <p class="payment-hint">Pastikan nomor dan nama penerima sudah benar sebelum transfer.</p>
+        </article>
+      </div>
+      <div class="payment-warning">⚠ Jangan melakukan pembayaran sebelum nomor DANA/QRIS dan identitas penerima dikonfirmasi langsung kepada seller.</div>
+    </section>
+
+    <section class="contact-section" id="kontak">
+      <div><div class="eyebrow">BUTUH BANTUAN?</div><h2>Siap memilih<br><span>paket yang tepat?</span></h2><p>Hubungi seller untuk bertanya tentang stok, detail paket, garansi, dan konfirmasi pembayaran.</p></div>
+      <div class="contact-actions"><a class="contact-link whatsapp" href="https://wa.me/6285215704210" target="_blank" rel="noopener"><span>◉</span><div><small>WHATSAPP</small><b>Chat Seller</b></div><strong>↗</strong></a><a class="contact-link telegram" href="https://t.me/ditzzidk" target="_blank" rel="noopener"><span>➤</span><div><small>TELEGRAM</small><b>@ditzzidk</b></div><strong>↗</strong></a></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">D</span><span>DITZZ<span class="brand-muted">STORE</span></span></a><p>© <span id="year"></span> Ditzz Store. All rights reserved.</p><a href="#top" class="back-top">Kembali ke atas ↑</a></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
